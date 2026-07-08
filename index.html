@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🎂 Feliz cumpleaños</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+  <!-- Se conserva exactamente tu referencia -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="partyBackground" aria-hidden="true">
+    <div class="partyGlow partyGlow--one"></div>
+    <div class="partyGlow partyGlow--two"></div>
+    <div class="balloons" id="balloons"></div>
+    <div class="confetti" id="confetti"></div>
+  </div>
+
+  <main class="stage">
+    <div class="scene" id="scene">
+
+      <!-- Pantalla inicial -->
+      <section class="giftIntro" id="giftIntro" aria-label="Regalo de cumpleaños">
+        <p class="eyebrow">Hay una sorpresa para ti ✨</p>
+        <h1 class="introTitle">¡Feliz cumpleaños! Pao</h1>
+        <p class="giftHint">Toca el moño para abrir tu regalo</p>
+
+        <button
+          class="giftBox"
+          id="bowBtn"
+          type="button"
+          aria-label="Abrir regalo de cumpleaños"
+        >
+          <span class="giftBox__shadow"></span>
+          <span class="giftBox__body"></span>
+          <span class="giftBox__ribbon giftBox__ribbon--vertical"></span>
+          <span class="giftBox__ribbon giftBox__ribbon--horizontal"></span>
+          <span class="giftBox__lid"></span>
+
+          <span class="giftBox__bow">
+            <span class="giftBox__loop giftBox__loop--left"></span>
+            <span class="giftBox__loop giftBox__loop--right"></span>
+            <span class="giftBox__knot"></span>
+          </span>
+
+          <span class="giftBox__spark giftBox__spark--one">✦</span>
+          <span class="giftBox__spark giftBox__spark--two">✦</span>
+          <span class="giftBox__spark giftBox__spark--three">✦</span>
+        </button>
+      </section>
+
+      <!-- Escena de cumpleaños -->
+      <section class="birthdayScene" id="birthdayScene" aria-hidden="true">
+        <div class="birthdayHeader">
+          <span class="birthdayHeader__mini">
+            Hoy celebramos a la mas mami de todas😍
+          </span>
+
+          <h2>¡Que todos tus deseos se hagan realidad!</h2>
+        </div>
+
+        <!-- Pastel animado -->
+        <div class="cakeStage" aria-label="Pastel de cumpleaños animado">
+          <div class="cakeSparkles" aria-hidden="true">
+            <span>✦</span>
+            <span>✧</span>
+            <span>✦</span>
+            <span>✧</span>
+          </div>
+
+          <div class="cake">
+            <div class="cake__plate"></div>
+
+            <div class="cake__layer cake__layer--bottom">
+              <span class="cake__dot cake__dot--1"></span>
+              <span class="cake__dot cake__dot--2"></span>
+              <span class="cake__dot cake__dot--3"></span>
+              <span class="cake__dot cake__dot--4"></span>
+              <span class="cake__dot cake__dot--5"></span>
+            </div>
+
+            <div class="cake__layer cake__layer--top"></div>
+
+            <div class="cake__icing">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="candles" aria-hidden="true">
+              <div class="candle candle--1"><span class="flame"></span></div>
+              <div class="candle candle--2"><span class="flame"></span></div>
+              <div class="candle candle--3"><span class="flame"></span></div>
+              <div class="candle candle--4"><span class="flame"></span></div>
+              <div class="candle candle--5"><span class="flame"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ramo original con cuatro tarjetas -->
+        <div class="bouquetArea">
+          <p class="bouquetInstruction">
+            Hay cuatro regalos escondidos en el ramo 💐
+          </p>
+
+          <!-- Flores decorativas del ramo original -->
+          <div class="flowers" aria-hidden="true">
+
+            <div class="flower flower--1">
+              <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__center"></div>
+
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+
+            <div class="flower flower--2">
+              <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__center"></div>
+
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+
+            <div class="flower flower--3">
+              <div class="flower__leafs flower__leafs--3">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__center"></div>
+
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+
+            <div class="flower flower--4">
+              <div class="flower__leafs flower__leafs--4">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__center"></div>
+
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+
+            <div class="flower flower--5">
+              <div class="flower__leafs flower__leafs--5">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__leaf flower__leaf--5"></div>
+                <div class="flower__leaf flower__leaf--6"></div>
+                <div class="flower__center"></div>
+
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Las tarjetas quedan metidas detrás del ramo -->
+          <div class="giftCards" id="giftCards" aria-label="Tarjetas de regalos">
+            <button class="giftCard giftCard--1" type="button" data-card="0">
+              <span class="giftCard__tab">Ábreme</span>
+              <span class="giftCard__number">01</span>
+              <span class="giftCard__icon">💌</span>
+              <span class="giftCard__title">Un mensaje</span>
+            </button>
+
+            <button class="giftCard giftCard--2" type="button" data-card="1">
+              <span class="giftCard__tab">Ábreme</span>
+              <span class="giftCard__number">02</span>
+              <span class="giftCard__icon">🎁</span>
+              <span class="giftCard__title">Un regalo</span>
+            </button>
+
+            <button class="giftCard giftCard--3" type="button" data-card="2">
+              <span class="giftCard__tab">Ábreme</span>
+              <span class="giftCard__number">03</span>
+              <span class="giftCard__icon">📸</span>
+              <span class="giftCard__title">Un recuerdo</span>
+            </button>
+
+            <button class="giftCard giftCard--4" type="button" data-card="3">
+              <span class="giftCard__tab">Ábreme</span>
+              <span class="giftCard__number">04</span>
+              <span class="giftCard__icon">⭐</span>
+              <span class="giftCard__title">Un deseo</span>
+            </button>
+          </div>
+
+          <!-- Imagen del ramo original -->
+          <div class="ramo" id="ramo" aria-hidden="true">
+            <img
+              src="https://github.com/Baque2005/Organizador/blob/master/unnamed%20(1).png?raw=true"
+              alt=""
+            >
+
+            <div class="montes">
+              <svg class="monte monte-izq" viewBox="0 0 120 60" width="120" height="60">
+                <path d="M0,60 Q30,10 60,60 Q90,30 120,60 Z" fill="#4a7c23" opacity="0.85"/>
+                <path d="M10,60 Q35,25 60,60 Q80,40 110,60 Z" fill="#6b8e23" opacity="0.7"/>
+              </svg>
+
+              <svg class="monte monte-der" viewBox="0 0 120 60" width="120" height="60">
+                <path d="M0,60 Q30,30 60,60 Q90,10 120,60 Z" fill="#4a7c23" opacity="0.85"/>
+                <path d="M10,60 Q40,40 60,60 Q85,25 110,60 Z" fill="#8fcf5a" opacity="0.7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal fuera de .scene para que nunca quede recortado -->
+  <div class="cardOverlay" id="cardOverlay" aria-hidden="true">
+    <article
+      class="cardModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <button
+        class="cardModal__close"
+        id="cardClose"
+        type="button"
+        aria-label="Cerrar tarjeta"
+      >
+        ×
+      </button>
+
+      <div class="cardModal__icon" id="modalIcon">🎁</div>
+      <p class="cardModal__label" id="modalLabel">REGALO 01</p>
+      <h3 id="modalTitle">Título del regalo</h3>
+      <p class="cardModal__body" id="modalBody">
+        Aquí va el contenido de la tarjeta.
+      </p>
+      <div class="cardModal__footer" id="modalFooter">
+        Con mucho cariño ✨
+      </div>
+    </article>
+  </div>
+
+  <!-- Se conserva exactamente tu referencia -->
+  <script src="app.js"></script>
+</body>
+</html>
